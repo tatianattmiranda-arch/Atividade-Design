@@ -3,13 +3,13 @@
 ![Status](https://img.shields.io/badge/status-prot%C3%B3tipo-blue)
 ![Tecnologias](https://img.shields.io/badge/tecnologias-HTML%20%7C%20CSS%20%7C%20JavaScript-orange)
 
-A **StyleStore** é uma proposta de loja virtual de roupas streetwear masculinas e femininas. O projeto busca facilitar a experiência de compra dos clientes e ajudar a administração da loja a organizar produtos, estoque e pedidos.
+A **Ateliê Aurora** é uma proposta de loja virtual de roupas streetwear masculinas e femininas. O projeto busca facilitar a experiência de compra dos clientes e ajudar a administração da loja a organizar produtos, estoque e pedidos.
 
 ## 1. Dor do negócio local
 
 A loja enfrenta dificuldades no atendimento e na organização das vendas quando depende principalmente de conversas individuais por WhatsApp e de controles manuais. Os clientes precisam perguntar sobre preços, tamanhos, cores e disponibilidade; ao mesmo tempo, a equipe pode ter dificuldade para manter o estoque atualizado, divulgar os produtos disponíveis e acompanhar os pedidos. Esse processo pode gerar demora no atendimento e oportunidades de venda perdidas.
 
-A StyleStore propõe centralizar a apresentação dos produtos e as principais etapas da compra em uma plataforma, além de oferecer uma área administrativa para apoiar a gestão da loja.
+A Ateliê Aurora propõe centralizar a apresentação dos produtos e as principais etapas da compra em uma plataforma, além de oferecer uma área administrativa para apoiar a gestão da loja.
 
 ## 2. Objetivos e solução proposta
 
@@ -23,7 +23,7 @@ A StyleStore propõe centralizar a apresentação dos produtos e as principais e
 
 O IdeaMap utilizado no planejamento do projeto está disponível na pasta `docs/`.
 
-![IdeaMap da StyleStore](docs/ideamap.webp)
+![IdeaMap da Ateliê Aurora](docs/ideamap.webp)
 
 ## 4. Requisitos do sistema
 
@@ -67,7 +67,7 @@ A lista também está separada em [docs/requisitos.md](docs/requisitos.md).
 
 ## 5. Arquitetura da informação — Figma
 
-O Sitemap e o User Flow da StyleStore foram organizados no Figma:
+O Sitemap e o User Flow da Ateliê Aurora foram organizados no Figma:
 
 **[Abrir Sitemap e User Flow](https://buffer-narrow-50526935.figma.site/)**
 
@@ -75,13 +75,13 @@ O material representa a organização das páginas e os caminhos de navegação 
 
 ## 6. Protótipo publicado — Base44
 
-**[Acessar a versão temporária da StyleStore](https://nippy-local-flow-hub.base44.app/)**
+**[Acessar a versão temporária da Ateliê Aurora](https://nippy-local-flow-hub.base44.app/)**
 
 Este endereço corresponde à versão de demonstração publicada no Base44.
 
 ## 7. Aplicação das 10 Heurísticas de Nielsen
 
-As heurísticas foram consideradas como diretrizes de usabilidade para orientar a interface e os fluxos da StyleStore:
+As heurísticas foram consideradas como diretrizes de usabilidade para orientar a interface e os fluxos da Ateliê Aurora:
 
 1. **Visibilidade do status do sistema:** apresentar confirmações e mensagens quando o usuário adiciona itens à sacola ou realiza ações.
 2. **Correspondência entre o sistema e o mundo real:** utilizar termos familiares ao público de uma loja, como produto, tamanho, cor, sacola e pedido.
