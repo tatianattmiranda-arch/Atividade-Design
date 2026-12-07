@@ -1,4 +1,4 @@
-# StyleStore — Loja Virtual Streetwear
+# Atelié Aurora — Loja Virtual Streetwear
 
 ![Status](https://img.shields.io/badge/status-prot%C3%B3tipo-blue)
 ![Tecnologias](https://img.shields.io/badge/tecnologias-HTML%20%7C%20CSS%20%7C%20JavaScript-orange)
